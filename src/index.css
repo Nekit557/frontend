@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+*{
+    font-family: Roboto, sans-serif;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input{
+  appearance: none;
+}
+
+input {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
