@@ -74,7 +74,7 @@ export default function AddPage(){
     console.log(date,type,amount, categoryId)
 
     return <>
-        <div className="p-5">
+        <div className="p-5 pb-[100px] bg-[#F3F4F8]">
             <div className="header flex items-center justify-between">
                 <Link to='/' className="text-5xl bg-white px-2 rounded-full">×</Link>
                 <p className="text-2xl font-bold">Новая операция</p>
@@ -131,12 +131,13 @@ export default function AddPage(){
                     <input type="text" onChange={(e)=>setNote(e.target.value)} placeholder="Не обязательно" className="field-sizing-content text-lg font-bold mr-4"/>
                 </div>
              </div>
-             <div className="w-full flex justify-center">
-                <button type="submit" className="absolute bottom-4 w-[95%] font-bold text-lg bg-[#4338CA] text-white  py-6 rounded-3xl">Сохранить операцию</button>
-
-             </div>
+             
                 
             </form>
         </div>
+        <div className="w-full flex justify-center bg-">
+                <button type="submit" className="fixed bottom-4 w-[95%] font-bold text-lg bg-[#4338CA] text-white  py-6 rounded-3xl">Сохранить операцию</button>
+
+             </div>
     </>
 }
