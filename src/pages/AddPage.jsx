@@ -132,12 +132,13 @@ export default function AddPage(){
                 </div>
              </div>
              
-                
-            </form>
-        </div>
-        <div className="w-full flex justify-center bg-">
+                <div className="w-full flex justify-center bg-">
                 <button type="submit" className="fixed bottom-4 w-[95%] font-bold text-lg bg-[#4338CA] text-white  py-6 rounded-3xl">Сохранить операцию</button>
 
              </div>
-    </>
+   
+            </form>
+        </div>
+         </>
+        
 }
