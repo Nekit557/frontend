@@ -17,7 +17,7 @@ function App() {
       <Route path='/' element={<MainPage/>}></Route>
       <Route path='/history' element={<HistoryPage/>}></Route>
       <Route path='/add' element={<AddPage/>}></Route>
-      <Route path='/budget' element={<BudgetPage/>}></Route>2
+      <Route path='/budget' element={<BudgetPage/>}></Route>
       <Route path='/settings' element={<SettingsPage/>}></Route>
     </Routes>
 
